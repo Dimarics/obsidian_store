@@ -15,7 +15,7 @@
               "state": {
                 "file": "Raspberry Pi/Руководство по Raspberry Pi.md",
                 "mode": "source",
-                "source": true,
+                "source": false,
                 "backlinks": null,
                 "propertiesDisplay": null,
                 "inlineTitle": null
