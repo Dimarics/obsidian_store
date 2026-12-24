@@ -13,13 +13,13 @@
 
 ## Распиновка
 
-![700](rpi_3b_pinout.png)
+![700](images/rpi_3b_pinout.png)
 
 ## Управление сетевым подключением
 
 Список сетей:
 ```bash
-nmcli connection show
+nmcli connection show  
 ```
 
 Подключение к сети:

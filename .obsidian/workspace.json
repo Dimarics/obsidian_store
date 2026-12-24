@@ -15,7 +15,7 @@
               "state": {
                 "file": "Raspberry Pi/Руководство по Raspberry Pi.md",
                 "mode": "source",
-                "source": false,
+                "source": true,
                 "backlinks": null,
                 "propertiesDisplay": null,
                 "inlineTitle": null
@@ -194,8 +194,9 @@
   },
   "active": "67ef08f2fbbafec9",
   "lastOpenFiles": [
-    "images/rpi_3b_pinout.png",
+    "Qt/Развёртывание проекта.md",
     "Raspberry Pi/Руководство по Raspberry Pi.md",
+    "images/rpi_3b_pinout.png",
     "Математика трансформаций.md",
     "images",
     "Распиновка.md",
@@ -205,7 +206,6 @@
     "Linux/WSL.md",
     "Linux/rsync.md",
     "Git",
-    "Qt/Развёртывание проекта.md",
     "ROS/RPlidar SDK.md",
     "ROS/Руководство по ROS.md",
     "45521c34cdeca7361a19acf6882c3371.jpg",
