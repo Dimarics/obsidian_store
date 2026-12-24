@@ -4,16 +4,16 @@
     "type": "split",
     "children": [
       {
-        "id": "e70a4e3d986232be",
+        "id": "dd5b71f8d1623f78",
         "type": "tabs",
         "children": [
           {
-            "id": "d13b1d26439fd6ec",
+            "id": "67ef08f2fbbafec9",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Git/Руководство по Git.md",
+                "file": "Raspberry Pi/Руководство по Raspberry Pi.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Руководство по Git"
+              "title": "Руководство по Raspberry Pi"
             }
           }
         ]
@@ -192,21 +192,23 @@
       "bases:Создать новую базу": false
     }
   },
-  "active": "d13b1d26439fd6ec",
+  "active": "67ef08f2fbbafec9",
   "lastOpenFiles": [
+    "images/rpi_3b_pinout.png",
     "Raspberry Pi/Руководство по Raspberry Pi.md",
-    "Raspberry Pi/Распиновка GPIO Raspberry Pi.png",
+    "Математика трансформаций.md",
+    "images",
+    "Распиновка.md",
     "Git/Руководство по Git.md",
+    "Docker/Руководство по Docker.md",
+    "Linux/SSH.md",
+    "Linux/WSL.md",
+    "Linux/rsync.md",
     "Git",
     "Qt/Развёртывание проекта.md",
-    "Математика трансформаций.md",
     "ROS/RPlidar SDK.md",
     "ROS/Руководство по ROS.md",
     "45521c34cdeca7361a19acf6882c3371.jpg",
-    "Linux/WSL.md",
-    "Linux/SSH.md",
-    "Linux/rsync.md",
-    "Docker/Руководство по Docker.md",
     "Qt",
     "ROS",
     "file:D:/Development/mahaon/Docker/YDLidar-SDK/README.pdf",
