@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Raspberry Pi/Руководство по Raspberry Pi.md",
+                "file": "Математика трансформаций.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Руководство по Raspberry Pi"
+              "title": "Математика трансформаций"
             }
           }
         ]
@@ -194,8 +194,8 @@
   },
   "active": "67ef08f2fbbafec9",
   "lastOpenFiles": [
-    "Qt/Развёртывание проекта.md",
     "Raspberry Pi/Руководство по Raspberry Pi.md",
+    "Qt/Развёртывание проекта.md",
     "images/rpi_3b_pinout.png",
     "Математика трансформаций.md",
     "images",
